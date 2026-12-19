@@ -23,13 +23,13 @@
 - **Mechanism:** Two-layer DLP validator and syntax-safe remediator for AI Skill packages (`.md`, `.py`, `.json`, `.html`) that detects hardcoded project codes, credentials, PII, internal infrastructure IDs, and business unit codes before publication.
 - **Verification:** Enforces rules `L01–L06` with AST/JSON-verified rollback, SARIF 2.1.0 output, **21 benchmark fixtures**, and **12 sanitized Power Automate cloud flows**.
 
-### [smart-traffic-vision](https://github.com/khangnd-design/smart-traffic-vision)
+### [smart-traffic-vision](https://github.com/khangnd-design/smart-traffic-vision) &nbsp;[![CI Status](https://github.com/khangnd-design/smart-traffic-vision/actions/workflows/ci.yml/badge.svg)](https://github.com/khangnd-design/smart-traffic-vision/actions/workflows/ci.yml)
 `Python` · `YOLO11s` · `ONNX` · `ByteTrack` · `FastAPI`
 
 - **Mechanism:** Five-class real-time traffic analytics pipeline (`bus`, `construction`, `cyclist`, `pedestrian`, `vehicle`) integrating ByteTrack multi-object tracking, bidirectional virtual line-crossing counting, and a FastAPI operations console.
 - **Verification:** Benchmarked 4 detector backends on **970 test images**; YOLO11s reached **0.7685 mAP@50** (0.7206 F1) at **33.08 FPS** on GPU (PyTorch) and **20.42 FPS** on CPU (ONNX).
 
-### [hm-supply-chain-ai](https://github.com/khangnd-design/hm-supply-chain-ai)
+### [hm-supply-chain-ai](https://github.com/khangnd-design/hm-supply-chain-ai) &nbsp;[![CI Status](https://github.com/khangnd-design/hm-supply-chain-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/khangnd-design/hm-supply-chain-ai/actions/workflows/ci.yml)
 `TypeScript` · `React` · `FastAPI` · `scikit-learn` · `Gemini API`
 
 - **Mechanism:** Full-stack demand forecasting and inventory simulation control tower serving dual `scikit-learn` models (monthly demand and safety-stock optimization) across **100 SKUs** with runtime guardrail overrides.
