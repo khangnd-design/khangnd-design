@@ -23,7 +23,7 @@
 - **Mechanism:** Two-layer DLP validator and syntax-safe remediator for AI Skill packages (`.md`, `.py`, `.json`, `.html`) that detects hardcoded project codes, credentials, PII, internal infrastructure IDs, and business unit codes before publication.
 - **Verification:** Enforces rules `L01–L06` with AST/JSON-verified rollback, SARIF 2.1.0 output, **21 benchmark fixtures**, and **12 sanitized Power Automate cloud flows**.
 
-### [ExamForge](https://github.com/khangnd-design/ExamForge)
+### [ExamForge](https://github.com/khangnd-design/ExamForge) &nbsp;[![CI Status](https://github.com/khangnd-design/ExamForge/actions/workflows/ci.yml/badge.svg)](https://github.com/khangnd-design/ExamForge/actions/workflows/ci.yml)
 `Python` · `LangGraph` · `FastAPI` · `Qdrant` · `Gemini API`
 
 - **Mechanism:** Local-first Hybrid RAG (`Qdrant` + `BM25` with Reciprocal Rank Fusion) and LangGraph exam-prep assistant that ingests course slides/PDFs (with Gemini Vision fallback), generates citation-grounded quizzes (`[file_name - Page N]`), diagnoses mistakes, and schedules reviews via deterministic SM-2 spaced repetition.
