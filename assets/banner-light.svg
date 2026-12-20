@@ -19,7 +19,7 @@
 
   <text x="44" y="84" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.4">Nguyen Duy Khang</text>
   <text x="44" y="114" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">AI Engineer  ·  Applied ML, Computer Vision &amp; Enterprise AI Agents</text>
-  <text x="44" y="142" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="500">FPT Software HCM  ·  B.S. Artificial Intelligence @ FPT University (GPA 3.6/4.0)</text>
+  <text x="44" y="142" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="500">FPT Software HCM  ·  B.S. AI (Junior) @ FPT University HCMC (GPA 3.0/4.0)</text>
 
   <g opacity="0.95">
     <rect x="720" y="42" width="136" height="24" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>

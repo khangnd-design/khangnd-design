@@ -4,7 +4,7 @@
   <img alt="Nguyen Duy Khang — AI Engineer specializing in Applied ML, Computer Vision, and Enterprise AI Agents" src="./assets/banner-light.svg" width="100%" />
 </picture>
 
-**AI Engineer** building applied machine learning systems, RAG & agent workflows, and real-time computer vision pipelines. Pursuing a **B.S. in Artificial Intelligence at FPT University** (GPA 3.6/4.0), with enterprise AI internship experience at **FPT Software HCM**.
+**AI Engineer** building applied machine learning systems, RAG & agent workflows, and real-time computer vision pipelines. Junior **B.S. in Artificial Intelligence** student at **FPT University HCMC** (GPA 3.0/4.0), with enterprise AI internship experience at **FPT Software HCM**.
 
 <p>
   <a href="mailto:khangnd1007@gmail.com"><img src="https://img.shields.io/badge/Email-khangnd1007%40gmail.com-0f172a?style=flat-square&logo=gmail&logoColor=white" alt="Email khangnd1007@gmail.com" /></a>
