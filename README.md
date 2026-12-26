@@ -38,10 +38,10 @@
 
 | Domain | Core Technologies |
 | :--- | :--- |
-| **AI Agents & RAG** | LangGraph, Hybrid RAG (Qdrant + BM25), Microsoft Copilot Studio, Power Platform, YAML Topics, Claude (Anthropic), Gemini API |
+| **AI Agents & RAG** | LangGraph, Hybrid RAG (Qdrant + BM25), Microsoft Copilot Studio, Power Platform, YAML Topics, Claude (Anthropic), Gemini API, ChromaDB |
 | **ML, NLP & Computer Vision** | PyTorch, YOLO11s, ONNX, ByteTrack, scikit-learn, XGBoost, BiLSTM, PhoBERT, ViSoBERT, WandB, Transformers, Pandas |
 | **Backend & Web** | FastAPI, Streamlit, React, TypeScript, SQLite, SQL |
-| **Languages & Tooling** | Python, Git/GitHub, GitHub Actions, Jupyter Notebook, Microsoft Excel Automation, pytest |
+| **Languages & Tooling** | Python, Git/GitHub, GitHub Actions, Jupyter Notebook, Microsoft Excel Automation, pytest, Ruff, Docker |
 
 ---
 
